@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+service ResultService {
+  rpc GetResult (ResultRequest) returns (ResultReply);
+}
+
+message ResultRequest {
+  string student_id = 1;
+}
+
+message ResultReply {
+  string student_id = 1;
+  int32 marks = 2;
+  string status = 3;
+}

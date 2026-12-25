@@ -31,7 +31,7 @@ def ring_election(initiator):
     return leader, len(visited) + len(informed)
 
 
-initiator = int(sys.argv[1])
+initiator = int(sys.argv[1]) if len(sys.argv) > 1 else 2
 if initiator not in PROCESSES or initiator in CRASHED:
     sys.exit(f"P{initiator} is not a running process")
 
